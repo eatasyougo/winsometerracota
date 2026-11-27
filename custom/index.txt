@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[2892,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-1eb6ea5b11dd77fc.js"],"CartProvider"]
+3:I[3598,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-1eb6ea5b11dd77fc.js"],"SiteChrome"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+6:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","974","static/chunks/app/page-3572b983297947d3.js"],""]
+7:I[5945,["228","static/chunks/app/custom/page-34a13ec863e1a3ab.js"],"CustomForm"]
+8:I[4431,[],"OutletBoundary"]
+a:I[5278,[],"AsyncMetadataOutlet"]
+c:I[4431,[],"ViewportBoundary"]
+e:I[4431,[],"MetadataBoundary"]
+f:"$Sreact.suspense"
+11:I[7150,[],""]
+:HL["/winsometerracota/_next/static/media/7b0b24f36b1a6d0b-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/winsometerracota/_next/static/media/af4bf8399d1aacdf-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/winsometerracota/_next/static/css/578db990853f5702.css","style"]
+0:{"P":null,"b":"AorFI1G_PU-bWvRJrXSrF","p":"/winsometerracota","c":["","custom",""],"i":false,"f":[[["",{"children":["custom",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/winsometerracota/_next/static/css/578db990853f5702.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_c923d0 __variable_b3d66c","children":["$","body",null,{"children":["$","$L2",null,{"children":[["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"page","children":["$","div",null,{"className":"wrap empty","children":[["$","h1",null,{"children":"That page isn’t in the studio"}],["$","$L6",null,{"className":"btn ink","href":"/shop","children":"Browse the shop"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]}]]}],{"children":["custom",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","section",null,{"className":"page","children":["$","div",null,{"className":"wrap split","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"Made for you"}],["$","h1",null,{"children":"Bring a colour, leave with a set."}],["$","p",null,{"className":"lede","children":"Winsome already makes pieces to a customer’s colours — an emerald crescent, a royal blue cord, a black leaf. Tell the studio the occasion and pay a design deposit. The balance is agreed before painting starts."}]]}],["$","$L7",null,{}]]}]}],null,["$","$L8",null,{"children":["$L9",["$","$La",null,{"promise":"$@b"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lc",null,{"children":"$Ld"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Le",null,{"children":["$","div",null,{"hidden":true,"children":["$","$f",null,{"fallback":null,"children":"$L10"}]}]}]]}],false]],"m":"$undefined","G":["$11",[]],"s":false,"S":true}
+d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+9:null
+12:I[622,[],"IconMark"]
+b:{"metadata":[["$","title","0",{"children":"Custom · Winsome"}],["$","meta","1",{"name":"description","content":"Handmade terracotta jewellery by Renuka, from a studio in Bengaluru. Necklace sets, jhumkas, and custom colours."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/winsometerracota/icon.svg?9c64ea677a151f16","type":"image/svg+xml","sizes":"any"}],["$","$L12","4",{}]],"error":null,"digest":"$undefined"}
+10:"$b:metadata"
