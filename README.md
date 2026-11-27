@@ -21,7 +21,7 @@ https://eatasyougo.github.io/winsometerracota/preview/
 
 That copy is the shop you can browse, plus the click-through screens. Paying, saving a note, and opening the studio desk need the server on this computer. The walkthrough already shows those screens.
 
-The studio desk is at http://localhost:3000/studio. The local password is in `.env.local` (`winsome-studio` unless you change it).
+The studio desk is at http://localhost:3000/studio. The password is `ADMIN_PASSWORD` in `.env.local`.
 
 ## Payments
 
