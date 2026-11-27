@@ -25,19 +25,20 @@ export const products: Product[] = [
   },
   {
     slug: "green-crescent-jhumkas",
-    name: "Green Crescent Jhumkas",
+    name: "Green Crescent Set",
     price: 690,
-    category: "earrings",
-    blurb: "Emerald crescents over a black bell and gold beads.",
+    category: "sets",
+    blurb: "A green and black collar with matching crescent jhumkas.",
     description:
-      "A crescent in deep green, a black bell with a maroon band, and a scatter of gold beads. This is a pair the studio often recolours — say what you want at checkout.",
+      "The set from the studio’s Instagram: a green-and-black collar on a green cord, with crescent jhumkas in green, black, and maroon, and a fall of gold beads. Custom colours are welcome — say what you want at checkout.",
     details: [
-      "Hook earrings",
-      "Often made in custom colours",
-      "Terracotta, painted and sealed by hand",
-      "Comes on a card, ready to gift",
+      "Necklace and matching hook earrings",
+      "Green, black, and maroon, with gold beads",
+      "Often recoloured to order",
+      "Photograph from the studio’s Instagram",
     ],
     plate: "crescent",
+    photo: "/products/green-crescent.jpg",
     instagram: "https://www.instagram.com/winsome_terracotta_jewelleries/p/DfWZhc2jyT5/",
   },
   {
@@ -55,6 +56,7 @@ export const products: Product[] = [
       "Adjustable cord",
     ],
     plate: "royal",
+    photo: "/products/royal-blue.jpg",
     instagram: "https://www.instagram.com/winsome_terracotta_jewelleries/p/DfE4-aovx-1/",
   },
   {
@@ -90,6 +92,7 @@ export const products: Product[] = [
       "Made to order",
     ],
     plate: "temple",
+    hidden: true,
   },
   {
     slug: "ruby-heart-jhumkas",
@@ -106,6 +109,7 @@ export const products: Product[] = [
       "Handmade terracotta",
     ],
     plate: "ruby",
+    hidden: true,
   },
   {
     slug: "custom-deposit",

@@ -47,7 +47,7 @@ Prices are checked on the server. The browser cannot set its own price.
 
 ## Before showing this as a live shop
 
-Instagram does not list prices, so the numbers in `lib/products.ts` are samples. Drawings stand in for pieces that only exist as reels. The Bold Black Leaf set uses the studio’s own photograph.
+Instagram does not list prices, so the numbers in `lib/products.ts` are samples. The green, royal blue, and leaf photographs are from the studio’s public Instagram. The lotus reel is a portrait, so that piece still uses a drawing.
 
 - Replace each `price` in `lib/products.ts`.
 - Replace drawings with photographs (set `photo` to a file in `public/products`).
@@ -59,11 +59,9 @@ Instagram does not list prices, so the numbers in `lib/products.ts` are samples.
 ## What is in the shop
 
 - Signature Lotus Necklace
-- Green Crescent Jhumkas
+- Green Crescent Set
 - Royal Blue Antique Set
 - Bold Black Leaf Set
-- Temple Coin Necklace
-- Ruby Heart Jhumkas
 - Custom design deposit of ₹500
 
 Shipping is ₹79, and free from ₹1,499. Orders are stored in `data/store.json` on this machine.

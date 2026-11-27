@@ -31,11 +31,15 @@ export function ShopBrowser() {
             Earrings
           </a>
         </div>
-        <div className="product-grid">
-          {pieces.map((product) => (
-            <ProductCard key={product.slug} product={product} />
-          ))}
-        </div>
+        {pieces.length === 0 ? (
+          <p className="muted">The earrings in the public photographs are paired with the sets above.</p>
+        ) : (
+          <div className="product-grid">
+            {pieces.map((product) => (
+              <ProductCard key={product.slug} product={product} />
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

@@ -27,9 +27,9 @@ const frames: Frame[] = [
     audience: "buyer",
     label: "Collection",
     title: "She browses the sets",
-    body: "Necklace sets and earrings, with filters. These catalogue prices are samples for the presentation. The leaf photograph is from the studio; the other pictures are drawings until final photos are added.",
+    body: "Necklace sets from the studio’s own photographs. These catalogue prices are samples for the presentation. The lotus is still a drawing, because the public reel is a portrait.",
     src: "/walkthrough/02-shop.png",
-    alt: "Shop grid showing the Signature Lotus Necklace at ₹1,890, Green Crescent Jhumkas at ₹690, and the Royal Blue Antique Set at ₹1,590",
+    alt: "Shop grid with the Green Crescent Set, the Royal Blue Antique Set, and the Bold Black Leaf Set photographed from Instagram",
   },
   {
     audience: "buyer",
